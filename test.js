@@ -3,3 +3,4 @@ function greet(name) {
 }
 
 console.log(greet("SentinelPR"));
+console.log("hello")
