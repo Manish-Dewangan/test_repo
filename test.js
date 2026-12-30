@@ -1,5 +1,6 @@
 function calculateTotal(items) {
     console.log("Calculating total");
+    console.log("SentinelPR quality verification");
 
     debugger;
 
