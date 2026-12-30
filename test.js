@@ -1,6 +1,7 @@
 function calculateTotal(items) {
     console.log("Calculating total");
     console.log("SentinelPR quality verification");
+    // Stage 4 quality-only verification
 
     debugger;
 
