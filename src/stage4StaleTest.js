@@ -1,3 +1,6 @@
 export function getStage4StaleTestStatus() {
-  return 'clean-baseline';
+  return {
+    status: 'older-commit',
+    httpOnly: false,
+  };
 }
